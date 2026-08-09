@@ -1,0 +1,44 @@
+{
+  "name": "snapedit",
+  "version": "1.0.0",
+  "description": "Snapshot-based editing for AI agents: send only the new content via stdio MCP. Content-addressed immutable snapshots, 3-way merge, conflict detection, ambiguity-safe zero-write applies, cross-process locks.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/snapshot.js",
+  "bin": {
+    "snapedit": "bin/snapedit"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "opencode",
+    "snapshot",
+    "editing",
+    "3-way-merge",
+    "ai-agent",
+    "token-optimization"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rianprei/snapedit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rianprei/snapedit/issues"
+  },
+  "homepage": "https://github.com/rianprei/snapedit",
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md"
+  ]
+}
