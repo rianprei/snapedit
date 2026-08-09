@@ -569,6 +569,10 @@ test('store: put of identical content is idempotent across processes (EEXIST rac
 });
 
 test('apply: uncreatable lock dir raises structured lock_unwritable, not raw EACCES', () => {
+  // Skip when running as root since root can write to any directory
+  if (process.getuid && process.getuid() === 0) {
+    return; // skip test as root
+  }
   const store = freshStore();
   const f = writeFile('re_lock.txt', 'a\nb\nc\n');
   const s = readSnapshot(f, {}, store);
